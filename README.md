@@ -1,4 +1,4 @@
-# ¡Hola! Soy Marcos Andrés Salas Berrio
+# ¡Hola! Soy Marcos Salas
 
 Desarrollador de software en formación, recién egresado de la etapa lectiva del técnico en Desarrollo de Software y actualmente en búsqueda de prácticas (etapa productiva) para seguir aprendiendo en un entorno real y aportar valor al equipo.
 
